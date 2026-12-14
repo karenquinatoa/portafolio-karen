@@ -1,0 +1,70 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 80vh;
+}
+
+.hero__texto {
+  background: var(--negro);
+  color: var(--blanco);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 48px;
+}
+
+.hero__etiqueta {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: #bbbbbb;
+}
+
+.hero__titulo {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.05;
+}
+
+.hero__rol {
+  background: var(--amarillo);
+  color: var(--negro);
+  font-weight: 700;
+  padding: 10px 16px;
+}
+
+.hero__descripcion {
+  color: #cccccc;
+  line-height: 1.6;
+}
+
+.hero__enlace {
+  color: var(--blanco);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-decoration: none;
+}
+
+.hero__enlace span {
+  color: var(--amarillo);
+  margin-left: 8px;
+}
+
+.hero__imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .hero__texto {
+    padding: 40px 24px;
+  }
+  .hero__imagen {
+    height: 400px;
+  }
+}
