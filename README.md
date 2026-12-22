@@ -1,4 +1,1 @@
-git mv public/redirects public/_redirects
-git add .
-git commit -m "Corrijo nombre de _redirects"
-git push
+<img width="1366" height="2643" alt="image" src="https://github.com/user-attachments/assets/196cbdc9-e031-451b-bc1c-abe0da801735" />
