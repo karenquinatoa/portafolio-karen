@@ -43,3 +43,18 @@
     gap: 16px;
   }
 }
+
+.navbar__boton {
+  background: var(--negro);
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 10px 20px;
+  border-radius: 999px;
+}
+
+.navbar__boton:hover {
+  background: var(--amarillo);
+  color: var(--negro);
+}

@@ -1,0 +1,65 @@
+.contact {
+  background: var(--gris);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+  padding: 80px 64px;
+}
+
+.contact__etiqueta {
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  color: #666666;
+  margin-bottom: 16px;
+}
+
+.contact__titulo {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.contact__texto {
+  font-size: 0.85rem;
+  color: #666666;
+}
+
+.contact__correo {
+  font-size: clamp(1.1rem, 2vw, 1.6rem);
+  font-weight: 500;
+  color: var(--negro);
+  margin-bottom: 16px;
+}
+
+.contact__linea {
+  height: 1px;
+  background: #d4d4cf;
+  margin-bottom: 16px;
+}
+
+.contact__redes {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 12px;
+}
+
+.contact__red {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--negro);
+}
+
+.contact__nota {
+  font-size: 0.7rem;
+  color: #888888;
+}
+
+@media (max-width: 800px) {
+  .contact {
+    grid-template-columns: 1fr;
+    padding: 56px 24px;
+    gap: 32px;
+  }
+}

@@ -1,0 +1,132 @@
+.projects {
+  background: var(--blanco);
+  padding: 96px 48px;
+  text-align: center;
+}
+
+.projects__etiqueta {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: #666666;
+  margin-bottom: 12px;
+}
+
+.projects__titulo {
+  display: inline-block;
+  font-size: 2.5rem;
+  font-weight: 800;
+  padding-bottom: 8px;
+  border-bottom: 6px solid var(--amarillo);
+  margin-bottom: 32px;
+}
+
+.projects__filtros {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 48px;
+}
+
+.projects__filtro {
+  background: transparent;
+  border: none;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  padding: 8px 4px;
+  cursor: pointer;
+  color: var(--texto);
+  border-bottom: 3px solid transparent;
+}
+
+.projects__filtro:hover,
+.projects__filtro--activo {
+  border-bottom: 3px solid var(--amarillo);
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.proyecto {
+  color: var(--texto);
+  background: var(--blanco);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.proyecto__imagen {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+  background: var(--gris);
+}
+
+.proyecto__imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.proyecto__overlay {
+  position: absolute;
+  inset: 0;
+  background: var(--amarillo);
+  color: var(--negro);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.proyecto:hover .proyecto__overlay {
+  opacity: 1;
+}
+
+.proyecto__info {
+  padding: 16px;
+}
+
+.proyecto__nombre {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.proyecto__categoria {
+  display: inline-block;
+  margin: 6px 0 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background: var(--negro);
+  color: var(--blanco);
+  padding: 2px 8px;
+}
+
+.proyecto__descripcion {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #555555;
+}
+
+@media (max-width: 900px) {
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .projects {
+    padding: 56px 20px;
+  }
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}

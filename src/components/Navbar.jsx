@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import "./Navbar.css"
 
 const Navbar = () => {
@@ -9,6 +10,7 @@ const Navbar = () => {
         <a href="#sobre-mi" className="navbar__link">Sobre mí</a>
         <a href="#proyectos" className="navbar__link">Proyectos</a>
         <a href="#contacto" className="navbar__link">Contacto</a>
+        <Link to="/login" className="navbar__boton">Iniciar sesión</Link>
       </nav>
     </header>
   )
